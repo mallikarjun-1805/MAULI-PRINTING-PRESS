@@ -1,0 +1,33 @@
+
+* {
+  scroll-margin-top: 90px;
+}
+
+.btn, .card, .gallery-grid img, .nav-links a {
+  transition: all .3s ease;
+}
+
+.hero-content {
+  animation: heroEnter 1s ease both;
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
